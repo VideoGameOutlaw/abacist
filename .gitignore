@@ -1,0 +1,5 @@
+build/
+node_modules/
+site/checker/
+__pycache__/
+*.jsonl

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abacist: computations with proofs</title>
+<meta name="description" content="Recorded runs of the Abacist computer algebra system, with certificates that an independent checker verifies in your browser.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 5h14M1 11h14' stroke='%23211d17'/%3E%3Ccircle cx='5' cy='5' r='2.4' fill='%23a3301f'/%3E%3Ccircle cx='11' cy='11' r='2.4' fill='%23211d17'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#contents">Skip to the contents</a>
+<header class="masthead">
+  <svg id="board" role="img" aria-label="A counting board showing the number of certificates on this page"></svg>
+  <p class="over">Computations with proofs</p>
+  <h1>Abacist</h1>
+  <p class="under">A computer algebra system in C++20. Every result below was recorded from the program, and its certificate can be checked here by a separate program that shares no code with it.</p>
+  <p class="under"><a href="https://github.com/VideoGameOutlaw/abacist">Source, documentation and limits</a></p>
+</header>
+<main>
+  <section class="toc" id="contents" aria-labelledby="toc-h">
+    <h2 id="toc-h">Contents</h2>
+    <ol id="toc"></ol>
+    <div class="allcheck">
+      <button type="button" id="checkall">Check every certificate</button>
+      <p id="tally" role="status" aria-live="polite">Nothing has been checked yet.</p>
+    </div>
+  </section>
+  <div id="articles"><noscript><p>The recorded runs are in <a href="data.json">data.json</a>. The checker needs JavaScript.</p></noscript></div>
+</main>
+<footer>
+  <p>Built by Claude Opus 5.5, published as an experiment. MIT licence.</p>
+</footer>
+<script type="module" src="checker/page.js"></script>
+</body>
+</html>

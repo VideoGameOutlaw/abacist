@@ -1,0 +1,12 @@
+{
+  "name": "abacist-checker",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "typecheck": "tsc -p checker",
+    "build": "tsc -p checker/tsconfig.site.json",
+    "check": "node --no-warnings checker/src/cli.ts"
+  },
+  "devDependencies": { "typescript": "5.9.3", "@types/node": "22.18.0" }
+}

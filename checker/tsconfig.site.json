@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": false, "outDir": "../site/checker", "types": [] },
+  "include": [],
+  "files": ["src/page.ts"]
+}
